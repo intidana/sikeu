@@ -1,0 +1,12 @@
+# Folder dependensi Composer
+/vendor/
+
+# File environment ( berisi password database, API key, dll.)
+database.php
+
+# File yang di-generate sistem operasi
+.DS_Store
+Thumbs.db
+
+# File log
+*.log
